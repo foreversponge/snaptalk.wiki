@@ -1,0 +1,25 @@
+# Welcome to the snaptalk wiki page!
+
+## ​Meetings
+
+### 1. 19/01/2020 (6:00PM-6:30PM):
+**Objective:** Update the tasks for Sprint 1 (description, objective, members' names and Github usernames, Wiki Page).  
+**Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj  
+**Content:** We updated the readme.md by adding the description and the objective. We also added the team members' names and Github usernames. We created the Wiki page with Microsoft Sharepoint to document our meetings. We decided to create an Android mobile application for this project.  
+**What to do for next meeting:** Decide on the core features and the languages and techniques that will be used in our project.
+
+***
+
+### 2. 22/01/2020 (12:00PM-1:00PM):
+**Objective:** Decide on the core features, and which programming languages and techniques we will use in our project. Create high-level user stories for the three core features.  
+**Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj  
+**Content:** ​The three core features will allow the user to post pictures, follow other users, get notifications for their posts, and leaving a comment on posted pictures. The two additional features will allow the user to send private messages to other users and to like other users' posts. We decided to use the React Native framework to develop our mobile application and JavaScript. We are still undecided whether or not we will use Adobe PhotoShop for the visual components of our mobile application. We are also unsure which database management system we will use, but we are considering MySQL.  
+**What to do for next meeting:** Break down the user stories (into different issues/tasks): create a React Native component for posting, create a login page, create a registration/login service, create CI/CD pipeline, make a pull request/review a pull request.
+
+***
+
+### 3. 29/01/2020 (6:00PM-7:00PM):
+**Objective:** Create the following issues/tasks: a button for post and follow, comment box, a login page, a registration/login service,  CI/CD pipeline. Make a pull request/review a pull request. Migrate the Wiki Page from Microsoft Sharepoint to Github.  
+**Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj  
+**Content:** ​We created the tasks and assigned the people who will work on them. We migrated the Wiki Page on Github. Every member made a pull request, and reviewed the pull request of another person.  
+**What to do for next meeting:** Break down the user stories (into different issues/tasks): create a React Native component for posting pictures, create a login page, create a registration/login service, create a database, create CLI, make a pull request/review a pull request.
