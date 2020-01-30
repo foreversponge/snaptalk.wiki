@@ -5,15 +5,15 @@
 ### 1. 19/01/2020 (6:00PM-6:30PM):
 **Objective:** Update the tasks for Sprint 1 (description, objective, members' names and Github usernames, Wiki Page).  
 **Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj  
-**Content:** We updated the readme.md by adding the description and the objective. We also added the team members' names and Github usernames. We created the Wiki page with Microsoft Sharepoint to document our meetings. We decided to create an Android mobile application for this project.  
-**What to do for next meeting:** Decide on the core features and the languages and techniques that will be used in our project.
+**Content:** We updated the readme.md by adding the description and the objectives of our project. We also added the team members' names and Github usernames. We created the Wiki Page with Microsoft Sharepoint to document our meetings. We decided to create an Android mobile application for this project.  
+**What to do for next meeting:** Decide on the core features as well as the programming languages and techniques that will be used in our project.
 
 ***
 
 ### 2. 22/01/2020 (12:00PM-1:00PM):
-**Objective:** Decide on the core features, and which programming languages and techniques we will use in our project. Create high-level user stories for the three core features.  
+**Objective:** Decide on the core features as well as the programming languages and techniques that will be used in our project. Create high-level user stories for the three core features.  
 **Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj  
-**Content:** ​The three core features will allow the user to post pictures, follow other users, get notifications for their posts, and leaving a comment on posted pictures. The two additional features will allow the user to send private messages to other users and to like other users' posts. We decided to use the React Native framework to develop our mobile application and JavaScript. We are still undecided whether or not we will use Adobe PhotoShop for the visual components of our mobile application. We are also unsure which database management system we will use, but we are considering MySQL.  
+**Content:** ​The three core features will allow the user to post pictures, follow other users, get notifications for their posts, and leave a comment on posted pictures. The two additional features will allow the user to send private messages to other users and to like other users' posts. We decided to use the React Native framework to develop our mobile application as well as JavaScript. We are still undecided on whether or not we will use Adobe Photoshop for the visual components of our mobile application. We are also unsure about which database management system we will use, but we are considering MySQL.  
 **What to do for next meeting:** Break down the user stories (into different issues/tasks): create a React Native component for posting, create a login page, create a registration/login service, create CI/CD pipeline, make a pull request/review a pull request.
 
 ***
