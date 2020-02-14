@@ -27,23 +27,23 @@
 ***
 
 ### 4. 7/02/2020 (11:00AM-12:00PM):
-Objective: Decide which core feature to focus on, create issues for that core feature.
-Members present: Samuel, Lauren, Cosmin, Razvan, Manraj
-Content: ​This meeting was not planned beforehand. We decided, for the second sprint, to work and finish the feature that allows users to follow other users. We decided that the first steps to take is to create the database and tables, as well as setting up the environment to run the React Native application. 
-What to do for next meeting: Break down the user stories (into different issues/tasks), create a database, create CI.
+**Objective:** Decide which core feature to focus on, create issues for that core feature.
+**Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj
+**Content:** ​This meeting was not planned beforehand. We decided, for the second sprint, to work and finish the feature that allows users to follow other users. We decided that the first steps to take is to create the database and tables, as well as setting up the environment to run the React Native application. 
+**What to do for next meeting:** Break down the user stories (into different issues/tasks), create a database, create CI.
 
 ***
 
 ### 5. 08/02/2020 (7:00PM-11:00PM):
-Objective: Set up the environment to run the React Native Application and test it on an Android device/emulator, create a MySQL database and create a table to input users' info.
-Members present: Samuel, Lauren, Cosmin, Razvan, Manraj
-Content: ​We successfully set up the environment for the application. We created the database and created a table for the users. We added more tasks for the "follow user" user story. We also started creating the CI, but it is not completed yet.
-What to do for next meeting: Create a table for posts, create a React Native component for following a user, finish CI.
+**Objective:** Set up the environment to run the React Native Application and test it on an Android device/emulator, create a MySQL database and create a table to input users' info.
+**Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj
+**Content:** ​We successfully set up the environment for the application. We created the database and created a table for the users. We added more tasks for the "follow user" user story. We also started creating the CI, but it is not completed yet.
+**What to do for next meeting:** Create a table for posts, create a React Native component for following a user, finish CI.
 
 ***
 
 ### 6. 12/02/2020 (6:00PM-11:00PM):
-Objective: Create a database with datbles, create a React Native component for posting a picture, finish CI pipeline.
-Members present: Samuel, Lauren, Cosmin, Razvan, Manraj
-Content: ​We successfully set up the database on Cosmin's computer, but it did not work when he tried on another computer. We created React Native components for the follow button, the post button, and for the profile page (number of followers, number of following, number of posts). We also implemented a function that will allow the user to take a picture and post it on his profile page. 
-What to do for next meeting: Implement the database with our profile page (finishing the tables for users and posts), create a comment box for users to comment on posts.
+**Objective:** Create a database with datbles, create a React Native component for posting a picture, finish CI pipeline.
+**Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj
+**Content:** ​We successfully set up the database on Cosmin's computer, but it did not work when he tried on another computer. We created React Native components for the follow button, the post button, and for the profile page (number of followers, number of following, number of posts). We also implemented a function that will allow the user to take a picture and post it on his profile page. 
+**What to do for next meeting:** Implement the database with our profile page (finishing the tables for users and posts), create a comment box for users to comment on posts.
