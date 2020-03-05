@@ -1,0 +1,1 @@
+![SnapTalk Architecture Diagram (MVC)](https://drive.google.com/file/d/1OHtASje7Ldzg4423KT4r6yoc2gRAjny7/view?usp=sharing)
