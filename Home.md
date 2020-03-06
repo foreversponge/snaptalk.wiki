@@ -43,7 +43,33 @@
 ***
 
 ### 6. 12/02/2020 (6:00PM-11:00PM):
-**Objective:** Create a database with datbles, create a React Native component for posting a picture, finish CI pipeline.
+**Objective:** Create a database with tables, create a React Native component for posting a picture, finish CI pipeline.
 **Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj
 **Content:** ​We successfully set up the database on Cosmin's computer, but it did not work when he tried on another computer. We created React Native components for the follow button, the post button, and for the profile page (number of followers, number of following, number of posts). We also implemented a function that will allow the user to take a picture and post it on his profile page. 
 **What to do for next meeting:** Implement the database with our profile page (finishing the tables for users and posts), create a comment box for users to comment on posts.
+
+***
+
+### 7. 24/02/2020 (6:00PM-7:00PM):
+**Objective:** Create a navigation bar, with a home screen, profile screen. Create a sign up page and login page.
+**Members present:** Samuel, Lauren, Manraj
+**Content:** ​We created a login page and sign up page. Navigation bar is still in progress. We are using React Navigation v5 and it is still very recent. The syntax is different for some components, so it is slowing down the learning process.
+**What to do for next meeting:** Finish authentication system and navigation bar.
+
+***
+
+### 8. 29/02/2020 (7:00PM-9:00PM):
+**Objective:** Finish navigation bar, work on block diagram and unit testing.
+**Members present:** Samuel, Lauren, Manraj
+**Content:** ​We created unit tests for the authentication system, but it has errors. We started working on the block diagram. We started writing acceptance tests.
+**What to do for next meeting:** Finish acceptance tests for authentication system, finish navigation bar.
+
+***
+
+### 9. 03/03/2020 (9:00PM-11:00PM):
+**Objective:** Store posted picture into the database. Work on navigation bar.
+**Members present:** Samuel, Manraj
+**Content:** Successfully managed to store the posted picture in the database. Home feed is also completed, however we cannot manage to fetch the information from the database. The front-end works, but backend needs to be worked on.
+**What to do for next meeting:** Fetch information from the database to post on the home feed the correct information.
+
+***
