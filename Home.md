@@ -73,3 +73,11 @@
 **What to do for next meeting:** Fetch information from the database to post on the home feed the correct information.
 
 ***
+
+### 10. 05/03/2020 (2:00PM-4:00PM):
+**Objective:** Work on the other core features. Fix CI.
+**Members present:** Samuel, Manraj, Lauren, Razvan, Cosmin
+**Content:** We managed to create successful builds with Travis CI when pushing the code or creating a pull request. The comment section is starting to look more and more to what we were expecting we still switched to firestore instead of the firebase real time database to be able to store pictures. We also worked on the follow feature, but it's still a WIP. The block diagram has also been completed.
+**What to do for next meeting:** Continue working more on the follow feature, finish implementing the comment section.
+
+***
