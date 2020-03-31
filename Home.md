@@ -27,7 +27,7 @@
 ***
 
 ### 4. 7/02/2020 (11:00AM-12:00PM):
-**Objective:** Decide which core feature to focus on, create issues for that core feature.
+**Objective:** Decide which core feature to focus on, create issues for that core feature.  
 **Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj  
 **Content:** ​This meeting was not planned beforehand. We decided, for the second sprint, to work and finish the feature that allows users to follow other users. We decided that the first steps to take is to create the database and tables, as well as setting up the environment to run the React Native application.  
 **What to do for next meeting:** Break down the user stories (into different issues/tasks), create a database, create CI.
