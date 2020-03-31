@@ -45,7 +45,7 @@
 ### 6. 12/02/2020 (6:00PM-11:00PM):
 **Objective:** Create a database with tables, create a React Native component for posting a picture, finish CI pipeline.
 **Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj
-**Content:** ​We successfully set up the database on Cosmin's computer, but it did not work when he tried on another computer. We created React Native components for the follow button, the post button, and for the profile page (number of followers, number of following, number of posts). We also implemented a function that will allow the user to take a picture and post it on his profile page. 
+**Content:** ​We successfully set up the database on Cosmin's computer, but it did not work when he tried on another computer. We created React Native components for the follow button, the post button, and for the profile page (number of followers, number of following, number of posts). We also implemented a function that will allow the user to take a picture and post it on his profile page.
 **What to do for next meeting:** Implement the database with our profile page (finishing the tables for users and posts), create a comment box for users to comment on posts.
 
 ***
