@@ -35,10 +35,10 @@
 ***
 
 ### 5. 08/02/2020 (7:00PM-11:00PM):
-**Objective:** Set up the environment to run the React Native Application and test it on an Android device/emulator, create a MySQL database and create a table to input users' info.
-**Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj
-**Content:** ​We successfully set up the environment for the application. We created the database and created a table for the users. We added more tasks for the "follow user" user story. We also started creating the CI, but it is not completed yet.
-**What to do for next meeting:** Create a table for posts, create a React Native component for following a user, finish CI.
+**Objective:** Set up the environment to run the React Native Application and test it on an Android device/emulator, create a MySQL database and create a table to input users' info.      
+**Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj     
+**Content:** ​We successfully set up the environment for the application. We created the database and created a table for the users. We added more tasks for the "follow user" user story. We also started creating the CI, but it is not completed yet.     
+**What to do for next meeting:** Create a table for posts, create a React Native component for following a user, finish CI.     
 
 ***
 
