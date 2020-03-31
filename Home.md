@@ -164,7 +164,7 @@
 
 ### 25. 31/03/2020 (3:00PM-6:00PM):
 **Objective:** Work on the powerpoint for the presentation.  
-**Members present:** Samuel, Manraj, Lauren, Razvan.  
+**Members present:** Samuel, Manraj, Lauren, Razvan, Cosmin.  
 **Content:** Finished the powerpoint for the presentation.  
 **What to do for next meeting:** Work on the video, the notification feature and unit tests.
 
