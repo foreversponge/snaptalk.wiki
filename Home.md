@@ -81,3 +81,91 @@
 **What to do for next meeting:** Continue working more on the follow feature, finish implementing the comment section.
 
 ***
+
+### 11. 10/03/2020 (7:00PM-9:00PM):
+**Objective:** Work on the feed screen.
+**Members present:** Samuel, Manraj, Lauren.
+**Content:** We managed to create a feed screen where the users' posts will appear. We realized that the post feature is the most important feature as the follow, the like feature and the comment all depend on it.
+**What to do for next meeting:** Work on the feed screen, fix the bug where the image would not appear.
+
+***
+
+### 13. 13/03/2020 (5:00PM-7:00PM):
+**Objective:** Work on the feed screen.
+**Members present:** Samuel, Manraj.
+**Content:** We managed to fix the bug where the post's image was not appearing in the home screen.
+**What to do for next meeting:** Work on the feed screen, work on user profile screen.
+
+***
+
+### 14. 15/03/2020 (7:00PM-8:00PM):
+**Objective:** Work on the profile page screen.
+**Members present:** Samuel, Manraj, Lauren.
+**Content:** We created a profile page screen, with a profile picture that will also be displayed in the users' posts.
+**What to do for next meeting:** Work on the feed screen, work on profile screen.
+
+***
+
+### 15. 18/03/2020 (9:00PM-11:00PM):
+**Objective:** Work on the profile page screen.
+**Members present:** Manraj, Lauren.
+**Content:** We created a component that updates the number of posts in the database and in the user profile screen. We have an issue where the posts will not appear until we rebuild the app.
+**What to do for next meeting:** Work on the feed screen and make it so that there is a way to "refresh" the screen.
+
+***
+
+### 16. 19/03/2020 (6:00PM-8:00PM):
+**Objective:** Work on the feed screen.
+**Members present:** Samuel, Manraj, Lauren.
+**Content:** We created a refresh method that allows the user to refresh the page, hence removing the need to rebuild the app to see the posts from the users. 
+**What to do for next meeting:** Work on the profile page screen that can be accessed by pressing on the names of the posts.
+
+***
+
+### 17. 19/03/2020 (2:00PM-4:00PM):
+**Objective:** Work on the profile page screen to be accessed on the home screen.
+**Members present:** Manraj, Lauren.
+**Content:** The user can now press on the names of the posts in the home screen and will access the target user's profile screen.
+**What to do for next meeting:** Work on the comment feature.
+
+***
+
+### 18. 20/03/2020 (6:00PM-8:00PM):
+**Objective:** Work on the comment feature
+**Members present:**  Samuel, Manraj, Razvan.
+**Content:** The user can now comment on posts in the home screen. We decided to split the home screen into two screens: the discovery screen, where user will see ALL posts, and the home screen, where the user will see posts only from the "following" users.
+**What to do for next meeting:** Work on the feed screen.
+
+***
+
+### 19. 21/03/2020 (5:00PM-7:00PM):
+**Objective:** Work on the profile screen
+**Members present:** Manraj, Lauren.
+**Content:** Each user's profile screen will now display the user's posts. All posts in the home screen and the profile screen are sorted in order of the time posted. 
+**What to do for next meeting:** Work on the feed screen.
+
+***
+
+### 23. 23/03/2020 (6:00PM-9:00PM):
+**Objective:** Work on the like feature and the following feature.
+**Members present:** Samuel, Manraj, Lauren.
+**Content:** Users can now like posts in the home screen. It will update the database, where it will keep track of which users liked which posts. Users can also follow other users now, and it will update the database, keeping track of which users are being followed and are following which users.
+**What to do for next meeting:** Work on the discovery and home screen.
+
+***
+
+### 24. 30/03/2020 (3:00PM-6:00PM):
+**Objective:** Work on the home and discovery screens. Work on comment feature. Refactor code.
+**Members present:** Samuel, Lauren, Razvan, Manraj.
+**Content:** Users now have two screens, where the Discovery screen shows ALL posts from all users, and the Home screen shows posts from "following" users only. Users can also edit and delete their comments from posts. Code was also refactored and formatted. Created extra files for the styling.
+**What to do for next meeting:** Work on the notification feature and unit tests.
+
+***
+
+### 25. 31/03/2020 (3:00PM-6:00PM):
+**Objective:** Work on the powerpoint for the presentation.
+**Members present:** Samuel, Manraj, Lauren.
+**Content:** Finished the powerpoint for the presentation.
+**What to do for next meeting:** Work on the video, the notification feature and unit tests.
+
+***
