@@ -157,7 +157,7 @@
 ### 24. 30/03/2020 (3:00PM-6:00PM):
 **Objective:** Work on the home and discovery screens. Work on comment feature. Refactor code.  
 **Members present:** Samuel, Lauren, Razvan, Manraj.  
-**Content:** Users now have two screens, where the Discovery screen shows ALL posts from all users, and the Home screen shows posts from "following" users only. Users can also edit and delete their comments from posts. Code was also refactored and formatted. Created extra files for the styling.  w
+**Content:** Users now have two screens, where the Discovery screen shows ALL posts from all users, and the Home screen shows posts from "following" users only. Users can also edit and delete their comments from posts. Code was also refactored and formatted. Created extra files for the styling.
 **What to do for next meeting:** Work on the notification feature and unit tests.
 
 ***
