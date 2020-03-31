@@ -19,7 +19,7 @@
 ***
 
 ### 3. 29/01/2020 (6:00PM-7:00PM):
-**Objective:** Create the following issues/tasks: a button for post and follow, comment box, a login page, a registration/login service,  CI/CD pipeline. Make a pull request/review a pull request. Migrate the Wiki Page from Microsoft Sharepoint to Github.  
+**Objective:** Create the following issues/tasks: a button for post and follow, comment box, a login page, a registration/login service,  CI/CD pipeline. Make a pull request/review a pull request. Migrate the Wiki Page from Microsoft Sharepoint to Github.
 **Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj  
 **Content:** ​We created the tasks and assigned the people who will work on them. We migrated the Wiki Page on Github. Every member made a pull request, and reviewed the pull request of another person.  
 **What to do for next meeting:** Break down the user stories (into different issues/tasks), create a React Native component for posting pictures, create a login page, create a registration/login service, create a database, create CLI, make a pull request/review a pull request.
@@ -28,7 +28,7 @@
 
 ### 4. 7/02/2020 (11:00AM-12:00PM):
 **Objective:** Decide which core feature to focus on, create issues for that core feature.
-**Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj
+**Members present:** Samuel, Lauren, Cosmin, Razvan, Manraj     
 **Content:** ​This meeting was not planned beforehand. We decided, for the second sprint, to work and finish the feature that allows users to follow other users. We decided that the first steps to take is to create the database and tables, as well as setting up the environment to run the React Native application. 
 **What to do for next meeting:** Break down the user stories (into different issues/tasks), create a database, create CI.
 
